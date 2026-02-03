@@ -1,0 +1,19 @@
+{
+    "name": "marco/proyecto-portafolio-udemy-5",
+    "description": "crearando-un-proyecto-con-poo",
+    "type": "project",
+    "authors": [
+        {
+            "name": "marco B",
+            "email": "marcobarreto444@gmail.com"
+        }
+    ],
+    "require": {
+        "intervention/image": "^3.11"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "./clases"
+        }
+    }
+}

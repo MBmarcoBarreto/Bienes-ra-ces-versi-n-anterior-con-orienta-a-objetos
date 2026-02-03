@@ -1,0 +1,57 @@
+.alerta {
+   
+    padding: .5rem;
+    text-align: center;
+    color: $blanco;
+    font-weight: $bold;
+    text-transform: uppercase;
+    margin: 1rem 0;
+   
+
+    &.error{
+        background-color: $rojo;
+        border-radius: 4rem;
+        margin: 1rem 9rem 1rem 9rem;
+    }
+
+    &.exito{
+        background-color: $verde;
+        
+    }
+}
+
+//hice otro para que el de arriva andara en mi p de anuncio creado correctamente 
+// .alerta-exito {
+   
+//     padding: .5rem;
+//     text-align: center;
+//     color: $blanco;
+//     font-weight: $bold;
+//     text-transform: uppercase;
+//     margin: 1rem 0;
+//     background-color: $verde;
+
+// }
+
+table.propiedades{
+    margin-top: 4rem;
+    width: 100%;
+    border-spacing: 0;
+
+    thead{
+        background-color: $verde;
+
+        th{
+            color: $blanco;
+            padding: 2rem;
+        }
+    }
+    .imagen-tabla{
+        width: 10rem;
+    }
+}
+
+.imagen-small{
+    width: 40rem;
+}
+
